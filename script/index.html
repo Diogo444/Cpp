@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Comprendre le cancer — Infos, dépistage & prévention</title>
+<meta name="description" content="Page pédagogique sur le cancer : définition, symptômes, facteurs de risque, prévention, dépistage et traitements.">
+<style>
+  :root{
+    --bg:#0b0f14; --card:#111826; --text:#e8eef6; --muted:#a9b8cf; --accent:#7dd3fc; --ok:#34d399; --warn:#fbbf24; --bad:#f87171;
+    --border:#1f2a3f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,sans-serif; background:radial-gradient(1200px 500px at 80% -10%, #1a2940 0%, #0b0f14 60%), var(--bg); color:var(--text);}
+  header{position:sticky; top:0; z-index:10; padding:16px clamp(16px,4vw,48px); display:flex; align-items:center; justify-content:space-between; gap:12px;
+    background:linear-gradient(#0b0f14dd,#0b0f1400); backdrop-filter:saturate(130%) blur(6px);}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.3px}
+  .logo{width:26px; height:26px; border-radius:7px; background:conic-gradient(from 210deg,#38bdf8,#7c4dff,#38bdf8); box-shadow:0 0 18px #38bdf880}
+  nav a{color:var(--muted); text-decoration:none; margin:0 8px; font-weight:600}
+  nav a:hover{color:var(--accent)}
+  .wrap{padding: clamp(20px, 4vw, 48px);}
+  .hero{display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:center; padding-top:8px}
+  .hero h1{font-size:clamp(26px,5vw,48px); margin:.2em 0}
+  .chip{display:inline-flex; gap:8px; align-items:center; background:#0f1624; color:#cfe6ff; padding:8px 12px; border:1px solid var(--border); border-radius:999px; font-size:12px; letter-spacing:.1em; text-transform:uppercase}
+  .card{background:linear-gradient(180deg,#111826,#0d1422); border:1px solid var(--border); border-radius:16px; padding:18px}
+  .grid{display:grid; gap:16px}
+  .two{grid-template-columns:1fr 1fr}
+  .three{grid-template-columns:repeat(3,1fr)}
+  @media (max-width: 900px){ .hero{grid-template-columns:1fr} .two,.three{grid-template-columns:1fr} }
+  h2{font-size: clamp(18px, 3.2vw, 28px); margin:0 0 8px}
+  p,li{color:var(--muted)}
+  .list{display:grid; gap:10px; margin-top:6px}
+  .row{display:flex; justify-content:space-between; gap:12px; padding:10px 12px; border-radius:12px; background:#0e1626; border:1px solid #1a2639}
+  .badge{font-size:11px; padding:6px 10px; border:1px solid #22334d; border-radius:999px}
+  .pill{padding:6px 10px; border-radius:999px; font-weight:700}
+  .ok{background:#062015; color:#bff3d3; border:1px solid #124d2c}
+  .warn{background:#251c04; color:#ffe3a3; border:1px solid #5b4a0a}
+  .bad{background:#2a0e10; color:#ffc7c7; border:1px solid #5c1820}
+  details{border-radius:12px}
+  summary{cursor:pointer; font-weight:700; color:#dfe9f7}
+  .cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+  .btn{padding:12px 14px; border-radius:12px; border:1px solid #243046; background:#101828; color:var(--text); text-decoration:none; font-weight:800}
+  .btn.primary{background:linear-gradient(180deg,#7dd3fc,#38bdf8); color:#06202a; border:1px solid transparent}
+  .note{font-size:13px; color:#90a4c1}
+  .table{width:100%; border-collapse:separate; border-spacing:0 8px}
+  .table th,.table td{padding:12px 14px; text-align:left}
+  .table thead th{color:#cfe6ff; font-size:14px}
+  .table tbody tr{background:#0e1626; border:1px solid #1a2639}
+  .table tbody tr td:first-child{border-radius:12px 0 0 12px}
+  .table tbody tr td:last-child{border-radius:0 12px 12px 0}
+  footer{padding:28px; text-align:center; color:#7e95b1}
+  .toggle{display:flex; align-items:center; gap:8px}
+  .search{display:flex; gap:8px}
+  input[type="search"]{width:100%; padding:10px 12px; border-radius:10px; border:1px solid #22334d; background:#0f1624; color:var(--text)}
+  mark{background:#3b82f6; color:#fff; padding:0 4px; border-radius:4px}
+  .sr-only{position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo" aria-hidden="true"></span> Comprendre le cancer</div>
+  <nav>
+    <a href="#definition">Définition</a>
+    <a href="#symptomes">Symptômes</a>
+    <a href="#prevention">Prévention</a>
+    <a href="#depistage">Dépistage</a>
+    <a href="#traitements">Traitements</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="chip">Ressource pédagogique</span>
+      <h1>Le cancer&nbsp;: l’essentiel à connaître</h1>
+      <p>Le cancer est un ensemble de maladies où des cellules se mettent à se multiplier de façon anormale. Cette page résume les points clés, comment réduire le risque, quand consulter, et les grandes familles de traitements.</p>
+      <div class="cta">
+        <a class="btn primary" href="#symptomes">Voir les signes d’alerte</a>
+        <a class="btn" href="#prevention">Réduire mon risque</a>
+      </div>
+      <p class="note">⚠️ Infos générales — ne remplace pas l’avis d’un·e professionnel·le de santé.</p>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h2 id="definition">Définition courte</h2>
+        <p>Un cancer naît d’une cellule qui acquiert des mutations et se divise sans contrôle. Il peut former une tumeur et parfois se propager (métastases). Il existe de nombreux types (sein, poumon, prostate, colorectal, peau, sang…).</p>
+      </div>
+      <div class="card">
+        <h2>Recherche rapide</h2>
+        <div class="search" role="search">
+          <label class="sr-only" for="q">Rechercher</label>
+          <input id="q" type="search" placeholder="Rechercher un mot (ex. dépistage, chimiothérapie…)" oninput="searchText()">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="symptomes" class="grid two">
+    <div class="card">
+      <h2>Signes d’alerte possibles</h2>
+      <table class="table" aria-describedby="nb-sympt">
+        <thead><tr><th>Symptôme</th><th>Commentaires</th></tr></thead>
+        <tbody>
+          <tr><td>Perte de poids inexpliquée</td><td>Sur plusieurs semaines/mois.</td></tr>
+          <tr><td>Fatigue persistante</td><td>Non soulagée par le repos.</td></tr>
+          <tr><td>Douleur nouvelle ou qui s’aggrave</td><td>Sans cause évidente.</td></tr>
+          <tr><td>Toux/voix enrouée qui persiste</td><td>> 3 semaines, surtout si fumeur·se.</td></tr>
+          <tr><td>Saignements inhabituels</td><td>Toux avec sang, selles noires/rouges, saignements gynécologiques anormaux…</td></tr>
+          <tr><td>Modification d’un grain de beauté</td><td>Asymétrie, bords irréguliers, couleur changeante, diamètre &gt; 6&nbsp;mm.</td></tr>
+          <tr><td>Boule/tuméfaction</td><td>Sein, testicule, ganglion… à faire évaluer.</td></tr>
+        </tbody>
+      </table>
+      <p id="nb-sympt" class="note">Ces symptômes peuvent avoir d’autres causes. L’avis médical est indispensable.</p>
+    </div>
+    <div class="card">
+      <h2>Consulter en urgence si…</h2>
+      <ul class="list">
+        <li class="row"><span>Détresse respiratoire, douleur thoracique intense, faiblesse d’un côté du corps</span><span class="pill bad">Urgent</span></li>
+        <li class="row"><span>Saignement abondant ou vomissements incoercibles</span><span class="pill bad">Urgent</span></li>
+        <li class="row"><span>Fièvre ≥ 38,5°C chez une personne en chimiothérapie</span><span class="pill bad">Urgent</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="prevention" class="grid three">
+    <div class="card">
+      <h2>Prévention (mode de vie)</h2>
+      <ul class="list">
+        <li class="row"><span>Ne pas fumer / arrêter</span><span class="pill ok">Réduction majeure</span></li>
+        <li class="row"><span>Limiter alcool</span><span class="pill ok">Moins c’est mieux</span></li>
+        <li class="row"><span>Alimentation équilibrée & activité physique</span><span class="pill ok">Poids sain</span></li>
+        <li class="row"><span>Protection solaire</span><span class="pill ok">SPF & vêtements</span></li>
+        <li class="row"><span>Vaccins</span><span class="pill ok">HPV, hépatite B</span></li>
+        <li class="row"><span>Environnement pro</span><span class="pill warn">Équipements/mesures</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 id="depistage">Dépistage (selon âge/risque)</h2>
+      <ul class="list">
+        <li class="row"><span>Sein</span><span>Mammographie régulière (femmes 50–74 ans en population générale)</span></li>
+        <li class="row"><span>Colorectal</span><span>Test de recherche de sang dans les selles puis coloscopie si positif</span></li>
+        <li class="row"><span>Col de l’utérus</span><span>Frottis/HPV test à intervalles recommandés</span></li>
+        <li class="row"><span>Poumon</span><span>Chez sujets à haut risque (tabac), voir avec un·e médecin</span></li>
+        <li class="row"><span>Peau</span><span>Auto-surveillance + examen si lésion douteuse</span></li>
+      </ul>
+      <p class="note">Les recommandations changent selon le pays et l’histoire personnelle — valider avec un·e professionnel·le.</p>
+    </div>
+    <div class="card">
+      <h2>Réduction du risque — simulateur rapide</h2>
+      <label for="smoke">Fumeur/se ?</label>
+      <select id="smoke"><option value="yes">Oui</option><option value="no">Non</option></select>
+      <label for="alcohol">Alcool (verres/semaine)</label>
+      <input id="alcohol" type="number" min="0" value="0">
+      <label for="move">Activité physique (min/semaine)</label>
+      <input id="move" type="number" min="0" value="0">
+      <button class="btn" onclick="score()">Calculer des pistes</button>
+      <p id="scoreMsg" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="traitements" class="grid two">
+    <div class="card">
+      <h2>Grandes familles de traitements</h2>
+      <ul class="list">
+        <li class="row"><span>Chirurgie</span><span>Retirer la tumeur/localisations accessibles.</span></li>
+        <li class="row"><span>Radiothérapie</span><span>Rayonnements ciblés pour détruire les cellules cancéreuses.</span></li>
+        <li class="row"><span>Chimiothérapie</span><span>Médicaments systémiques, souvent par cycles.</span></li>
+        <li class="row"><span>Thérapies ciblées</span><span>Agissent sur des anomalies moléculaires spécifiques.</span></li>
+        <li class="row"><span>Immunothérapie</span><span>Stimule le système immunitaire contre la tumeur.</span></li>
+        <li class="row"><span>Hormonothérapie</span><span>Pour cancers hormono-dépendants (ex. sein, prostate).</span></li>
+        <li class="row"><span>Essais cliniques</span><span>Accès à des approches innovantes encadrées.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 id="faq">FAQ & idées reçues</h2>
+      <details class="row"><summary>Est-ce toujours héréditaire ?</summary><p>Non. La plupart des cancers ne sont pas héréditaires. Certains syndromes génétiques augmentent le risque — d’où l’intérêt d’un avis spécialisé si antécédents marqués.</p></details>
+      <details class="row"><summary>La douleur est-elle systématique ?</summary><p>Non. Beaucoup de cancers débutants ne font pas mal, d’où l’importance du dépistage.</p></details>
+      <details class="row"><summary>Peut-on prévenir tous les cancers ?</summary><p>On peut réduire le risque, pas l’annuler totalement.</p></details>
+      <details class="row"><summary>Quand demander un 2ᵉ avis ?</summary><p>À tout moment si des doutes persistent sur le diagnostic ou le plan de traitement.</p></details>
+    </div>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>Glossaire rapide</h2>
+      <ul class="list">
+        <li class="row"><span>Benin / Malin</span><span>Bénin = non cancéreux ; malin = cancéreux, peut se propager.</span></li>
+        <li class="row"><span>Biopsie</span><span>Prélèvement de tissu pour analyse au microscope.</span></li>
+        <li class="row"><span>Métastase</span><span>Propagation du cancer à distance du site d’origine.</span></li>
+        <li class="row"><span>Rémission</span><span>Disparition partielle ou complète des signes de cancer.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Besoin d’aide maintenant ?</h2>
+      <p>Si tu présentes des symptômes préoccupants ou un résultat de test anormal, contacte ton/ta médecin, le 15 (SAMU) en France en cas d’urgence, ou un centre d’oncologie le plus proche.</p>
+      <a class="btn" href="#" onclick="alert('Cette page est un exemple. Contacte les services de santé de ton pays.'); return false;">Trouver des ressources locales</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2025 — Ressource éducative. Cette page n’assure ni diagnostic ni prise en charge médicale.
+</footer>
+
+<script>
+  // simple search/highlight
+  function searchText(){
+    const q = document.getElementById('q').value.trim().toLowerCase();
+    // remove old marks
+    document.querySelectorAll('mark[data-hi]').forEach(m=>{
+      const parent = m.parentNode;
+      parent.replaceChild(document.createTextNode(m.textContent), m);
+      parent.normalize();
+    });
+    if(!q) return;
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeValue.trim().length>0 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+    });
+    const terms = q.split(/\s+/).filter(Boolean);
+    while(walker.nextNode()){
+      const node = walker.currentNode;
+      const text = node.nodeValue;
+      let replaced = text;
+      terms.forEach(t=>{
+        const re = new RegExp('('+escapeRegExp(t)+')','gi');
+        replaced = replaced.replace(re,'<mark data-hi>$1</mark>');
+      });
+      if(replaced !== text){
+        const span = document.createElement('span');
+        span.innerHTML = replaced;
+        node.parentNode.replaceChild(span, node);
+      }
+    }
+  }
+  function escapeRegExp(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+
+  // mini "score" pédagogique non médical
+  function score(){
+    const smoke = document.getElementById('smoke').value;
+    const alcohol = Number(document.getElementById('alcohol').value||0);
+    const move = Number(document.getElementById('move').value||0);
+    const tips = [];
+    if(smoke==='yes') tips.push('Arrêt du tabac : bénéficie à tout âge (accompagnement + substituts).');
+    if(alcohol>0) tips.push('Réduire l’alcool : viser des semaines à 0 consommation.');
+    if(move<150) tips.push('Bouger davantage : objectif 150–300 min/semaine d’activité modérée.');
+    if(tips.length===0) tips.push('Déjà de bons repères ! Continue à les maintenir.');
+    document.getElementById('scoreMsg').textContent = 'Pistes personnalisées : ' + tips.join(' ');
+  }
+</script>
+</body>
+</html>
